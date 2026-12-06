@@ -1,0 +1,24 @@
+name: LockOn
+options:
+  bundleIdPrefix: com.lockon
+  deploymentTarget:
+    iOS: "17.0"
+targets:
+  LockOn:
+    type: application
+    platform: iOS
+    sources:
+      - Sources
+    settings:
+      base:
+        PRODUCT_NAME: LockOn
+        PRODUCT_BUNDLE_IDENTIFIER: com.lockon.camera
+        SWIFT_VERSION: 5.9
+        TARGETED_DEVICE_FAMILY: "1,2"
+        IPHONEOS_DEPLOYMENT_TARGET: "17.0"
+        INFOPLIST_KEY_NSCameraUsageDescription: "LockOn needs camera access to take and compose photos."
+        INFOPLIST_KEY_NSPhotoLibraryAddUsageDescription: "LockOn saves your edited photos to your library."
+        INFOPLIST_KEY_NSMotionUsageDescription: "LockOn uses device motion for the horizon level."
+        GENERATE_INFOPLIST_FILE: YES
+        CODE_SIGNING_ALLOWED: NO
+        CODE_SIGNING_REQUIRED: NO
